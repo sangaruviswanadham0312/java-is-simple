@@ -32,7 +32,7 @@ public class LargestPrime {
 	    }else {
 	    	System.out.println("Smallest Prime Number is:"+LargestPrime);
 	    }
-	sc.close();
+
 
 	}
 

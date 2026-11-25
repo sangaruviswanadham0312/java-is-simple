@@ -8,8 +8,6 @@ public class Bankaccount2 {
 	  obj.setBalance(100000.00);
 	  System.out.println("Account HolderName:"+obj.getAccountHoldername());
 	  System.out.println("Account Balance:"+obj.getBalance());
-	  
-
 	}
 
 }

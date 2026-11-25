@@ -53,7 +53,6 @@ public class Operators {
         System.out.println("-------instanceof-----");
         Integer i=10;
         System.out.println(i instanceof Integer);
-        System.out.println(i instanceof Number);
         System.out.println(i instanceof Object);
         System.out.println(null instanceof Integer);
         System.out.println(null instanceof Number);

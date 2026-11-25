@@ -9,7 +9,7 @@ public class ForLoop {
 // 1.Write a Java program to print numbers from 1 to 20 using a for loop.
 		  for (int i = 1; i <= 20; i++) {
 	            System.out.print(i + " ");
-	            System.out.println();
+	          
 	        }
 // 2.Write a Java program to print all even numbers from 1 to 50 using a for loop.
 		  System.out.println("=================");

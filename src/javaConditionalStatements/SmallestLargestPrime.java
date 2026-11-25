@@ -1,7 +1,6 @@
 package javaConditionalStatements;
 // SmallestLargestPrime And Sum of those two numbers
 import java.util.Scanner;
-
 public class SmallestLargestPrime {
     public static void main(String[] args) {
     	Scanner sc=new Scanner(System.in);
@@ -20,7 +19,7 @@ public class SmallestLargestPrime {
     			if(n%i==0) {
     				isPrime=false;
     				break;
-    			}
+    				}
     		}
     		if(isPrime) {
     			if(smallestNumber==-1) {

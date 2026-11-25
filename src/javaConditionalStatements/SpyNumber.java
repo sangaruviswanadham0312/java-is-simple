@@ -23,7 +23,7 @@ public class SpyNumber {
 			System.out.println(original+" is Not a Spy Number");
 		}
 		 System.out.println("Sum = " + sum);
-	        System.out.println("Product = " + product);
+	     System.out.println("Product = " + product);
 
 	}
 

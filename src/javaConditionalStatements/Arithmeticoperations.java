@@ -26,7 +26,7 @@ public class Arithmeticoperations {
 System.out.println("Do You Want Continu Y/N");
 yn=sc.next();
 
-	}while(yn.equalsIgnoreCase(yn));
+	}while(yn.equalsIgnoreCase("y"));
 		System.out.println("You Click for Exit");
 	}
 }

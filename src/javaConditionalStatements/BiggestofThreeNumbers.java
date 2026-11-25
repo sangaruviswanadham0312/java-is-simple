@@ -12,12 +12,11 @@ public class BiggestofThreeNumbers {
 		int c=sc.nextInt();
 		if(a>b && a>c) {
 			System.out.println(a+" is a Biggest Number");
-		}else if (b>a && b>c) {
+		}else if (b>c) {
 			System.out.println(b+" is a Biggest Number");
-		} else if(c>a && c>a) {
-			System.out.println(c+" is a Biggest Number");
+		
 		}else {
-			System.out.println("Three Numbers Are equl");
+			System.out.println(c+ "is a biggest number");
 		}
 
 	}

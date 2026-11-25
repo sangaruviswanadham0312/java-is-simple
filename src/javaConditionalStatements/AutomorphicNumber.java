@@ -13,8 +13,9 @@ public class AutomorphicNumber {
         int temp=n;
         int digits=0;
         while(temp>0) {
-        	digits++;
         	temp=temp/10;
+        	digits++;
+        	
         }
         int diviser=1;
         for(int i=1;i<=digits;i++) {
