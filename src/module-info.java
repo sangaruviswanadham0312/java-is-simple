@@ -1,10 +1,4 @@
-/**
- * 
- */
-/**
- * 
- */
 module javaprogramming {
-	requires jdk.jdi;
-	requires java.sql;
+    requires jdk.jdi;
+    requires java.sql;
 }
