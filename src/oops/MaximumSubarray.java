@@ -1,0 +1,14 @@
+package oops;
+
+public class MaximumSubarray {
+	    public static void main(String[] args) {
+           int a[] = {-2, 1, -3, 6, -1, 2, 1, -5, 4};
+	        int maxSum = a[0];
+	        int currentSum = a[0];
+	        for (int i = 1; i < a.length; i++) {
+	            currentSum = Math.max(a[i], currentSum + a[i]);
+	            maxSum = Math.max(maxSum, currentSum);
+	        }
+	        System.out.println("Maximum Subarray Sum: " + maxSum);
+	    }
+	}
